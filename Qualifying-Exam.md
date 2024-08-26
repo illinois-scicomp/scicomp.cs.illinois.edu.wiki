@@ -9,7 +9,7 @@ There are numerous facts and techniques that should be known by every PhD gradua
 
 # Advice to the Student
 You should take both CS 450 and CS 555 unless you have already taken equivalent courses elsewhere and done well in them.
-You should obtain several intermediate-level books on numerical analysis and use them to flesh out your knowledge of the topics listed in the syllabus (specific suggestions are given in the accompanying [reading list](https://wiki.illinois.edu//wiki/display/scg/NA+Qualifying+Exam)). There is often more than one way to express various definitions, theorems, and algorithms, and you should find ways of expressing them that you are comfortable with.
+You should obtain several intermediate-level books on numerical analysis and use them to flesh out your knowledge of the topics listed in the syllabus (specific suggestions are given in the accompanying [reading list](#qualifying-exam)). There is often more than one way to express various definitions, theorems, and algorithms, and you should find ways of expressing them that you are comfortable with.
 You should confer with your faculty advisor, who can give you a realistic assessment of your potential as well as specific advice on exam preparation.
 You should practice as much as possible by answering the sample questions and questions from previous NA Qual exams, and by conducting mock quals with fellow students and/or your advisor. The latter will give you experience answering questions "on your feet" in a setting that approximates that of the actual exam, and will help you become more comfortable with the exam format.
 
@@ -17,54 +17,58 @@ You should practice as much as possible by answering the sample questions and qu
 The student is expected to have a general knowledge of the following topics at about the level covered in the lectures, lecture notes, textbooks, and prerequisites for CS 450 and CS 555. For each topic (concept, theorem, problem, algorithm, etc.) listed, standard questions that might be asked include its definition, existence, uniqueness, characterization, derivation, proof, applicability, sensitivity, stability, accuracy, convergence, computational complexity, etc., as may be relevant.
 
 ## Numerical Computation
-General error analysis: well-posed problems, problems vs. algorithms, data error vs. computational error, forward error vs. backward error, conditioning of a problem, stability of an algorithm.
-Finite-precision computation: floating-point numbers, rounding rules, machine precision, floating-point arithmetic, cancellation.
-Operation counts, "big O" notation.
+- General error analysis: well-posed problems, problems vs. algorithms, data error vs. computational error, forward error vs. backward error, conditioning of a problem, stability of an algorithm.
+- Finite-precision computation: floating-point numbers, rounding rules, machine precision, floating-point arithmetic, cancellation.
+- Operation counts, "big O" notation.
 
 ## Systems of Linear Equations
-Mathematical background: vector spaces, subspaces, linear independence, rank, dimension, span, basis, null space, determinant, existence and uniqueness of solutions to linear systems, permutation matrices, transpose, conjugate transpose, symmetric matrices, Hermitian matrices, partitioned matrices.
-Norms and conditioning: vector norm, matrix norm, condition number of a matrix, error bounds for solutions to linear systems, residual vs. error.
-Gaussian elimination: LU factorization, permutations, partial pivoting, complete pivoting, growth factor, scaling, diagonal dominance, iterative refinement, Gauss-Jordan elimination, rank-one updating.
-Symmetric matrices: symmetric positive definite matrices, Cholesky factorization, symmetric indefinite systems.
-Sparse linear systems: band matrices, sparse storage schemes, graph of a matrix, graph interpretation of elimination, fill, reordering for sparsity, nested dissection, minimum degree.
-Stationary iterative methods: spectral radius, convergence rate, Jacobi, Gauss-Seidel, and SOR methods.
-Conjugate gradient method: finite convergence, optimality, conjugacy of search directions.
+- Mathematical background: vector spaces, subspaces, linear independence, rank, dimension, span, basis, null space, determinant, existence and uniqueness of solutions to linear systems, permutation matrices, transpose, conjugate transpose, symmetric matrices, Hermitian matrices, partitioned matrices.
+- Norms and conditioning: vector norm, matrix norm, condition number of a matrix, error bounds for solutions to linear systems, residual vs. error.
+- Gaussian elimination: LU factorization, permutations, partial pivoting, complete pivoting, growth factor, scaling, diagonal dominance, iterative refinement, Gauss-Jordan elimination, rank-one updating.
+- Symmetric matrices: symmetric positive definite matrices, Cholesky factorization, symmetric indefinite systems.
+- Sparse linear systems: band matrices, sparse storage schemes, graph of a matrix, graph interpretation of elimination, fill, reordering for sparsity, nested dissection, minimum degree.
+- Stationary iterative methods: spectral radius, convergence rate, Jacobi, Gauss-Seidel, and SOR methods.
+- Conjugate gradient method: finite convergence, optimality, conjugacy of search directions.
 
 ## Linear Least Squares Problems
-Mathematical background: orthogonality, idempotence, orthogonal projectors, existence and uniqueness of least squares solutions to (not necessarily square) linear systems, normal equations.
-Orthogonalization methods: orthogonal matrices, Householder reflections, Givens rotations, QR factorization, classical and modified Gram-Schmidt orthogonalization.
-Singular value decomposition: rank, Euclidean norm, condition number, and pseudoinverse of a matrix in terms of its SVD; orthonormal bases, lower-rank approximation.
-Algebraic Eigenvalue Problems
-Mathematical background: eigenvalues, characteristic polynomial, Cayley-Hamilton Theorem, algebraic and geometric multiplicity, defective matrix, diagonalizable matrices, normal matrices, invariant subspaces, block triangular matrices, Schur form, real Schur form, Jordan form, Gershgorin Theorem.
-Power method, inverse iteration, Raleigh quotient iteration, deflation.
-QR iteration: simultaneous iteration, orthogonal iteration, QR iteration, reduction to Hessenberg or tridiagonal form, shifts.
-Krylov subspace methods: Lanczos iteration, Arnoldi iteration
-Jacobi iteration
-Nonlinear Equations and Optimization
-Mathematical background: Intermediate Value Theorem, Inverse Function Theorem, Contraction Mapping Theorem, coerciveness, convexity, gradient vector, Hessian matrix, optimality conditions.
-Convergence rates, order of convergence, simple vs. multiple root.
-Single equations: bisection, fixed-point iteration, Newton's method, secant method, inverse interpolation, safeguarded methods.
-Systems of equations: fixed-point iteration, Jacobian matrix, Newton's method, Broyden's method, robust (damped or trust-region) Newton-like methods.
-One-dimensional optimization: golden section search, successive parabolic interpolation, Newton's method, safeguarded methods.
-Multidimensional unconstrained optimization: steepest descent method, Newton's method, quasi-Newton methods, conjugate gradient method, line search, trust-region methods.
-Interpolation and Approximation
-Mathematical background: existence and uniqueness of interpolant.
-Polynomial interpolation: Vandermonde matrix, Lagrange and Newton forms, divided differences, Hermite interpolation, convergence and error bound for polynomial interpolation of a continuous function, Runge phenomenon, Chebyshev points, Taylor polynomial.
-Piecewise polynomial interpolation: Hermite cubic interpolation, splines, cubic spline interpolation, natural cubic spline.
-Trigonometric interpolation: discrete Fourier transform, FFT algorithm
-Orthogonal polynomials: function spaces, inner products, orthogonality, Gram-Schmidt orthogonalization, three-term recurrence, Legendre polynomials, Chebyshev polynomials.
-Polynomial approximation: Weierstass Approximation Theorem, best uniform approximation, least squares approximation.
-Numerical Integration and Differentiation
-Mathematical background: Riemann sums, existence of Riemann integral, ill-posedness of differentiation.
-Numerical quadrature: interpolatory quadrature, method of undetermined coefficients, moment equations, Newton-Cotes quadrature, midpoint rule, trapezoid rule, Simpson's rule, Gaussian quadrature, composite quadrature, adaptive quadrature.
-Extrapolation methods: Richardson extrapolation, Romberg integration
-Numerical differentiation: conditioning, interpolation, smoothing, finite difference approximations.
-Initial Value Problems for ODEs
-Mathematical background: order, reduction to first order, autonomous systems, stability of solutions, linear homogeneous systems with constant coefficients, Jacobian matrix for a nonlinear system.
-Basic numerical methods: Euler's method, backward Euler method, trapezoid method.
-Accuracy and stability: truncation error, local error, global error, order of accuracy, stability of numerical method, scalar test problem, convergence, difference equations, root condition, local error estimation, step size control.
-Multistep methods: explicit and implicit Adams methods, predictor-corrector methods, backward differentiation formulas, solution of implicit equations.
-Taylor series, Runge-Kutta, and extrapolation methods.
+- Mathematical background: orthogonality, idempotence, orthogonal projectors, existence and uniqueness of least squares solutions to (not necessarily square) linear systems, normal equations.
+- Orthogonalization methods: orthogonal matrices, Householder reflections, Givens rotations, QR factorization, classical and modified Gram-Schmidt orthogonalization.
+- Singular value decomposition: rank, Euclidean norm, condition number, and pseudoinverse of a matrix in terms of its SVD; orthonormal bases, lower-rank approximation.
+- Algebraic Eigenvalue Problems
+- Mathematical background: eigenvalues, characteristic polynomial, Cayley-Hamilton Theorem, algebraic and geometric multiplicity, defective matrix, diagonalizable matrices, normal matrices, invariant subspaces, block triangular matrices, Schur form, real Schur form, Jordan form, Gershgorin Theorem.
+- Power method, inverse iteration, Raleigh quotient iteration, deflation.
+- QR iteration: simultaneous iteration, orthogonal iteration, QR iteration, reduction to Hessenberg or tridiagonal form, shifts.
+- Krylov subspace methods: Lanczos iteration, Arnoldi iteration
+- Jacobi iteration
+
+## Nonlinear Equations and Optimization
+- Mathematical background: Intermediate Value Theorem, Inverse Function Theorem, Contraction Mapping Theorem, coerciveness, convexity, gradient vector, Hessian matrix, optimality conditions.
+- Convergence rates, order of convergence, simple vs. multiple root.
+- Single equations: bisection, fixed-point iteration, Newton's method, secant method, inverse interpolation, safeguarded methods.
+- Systems of equations: fixed-point iteration, Jacobian matrix, Newton's method, Broyden's method, robust (damped or trust-region) Newton-like methods.
+- One-dimensional optimization: golden section search, successive parabolic interpolation, Newton's method, safeguarded methods.
+- Multidimensional unconstrained optimization: steepest descent method, Newton's method, quasi-Newton methods, conjugate gradient method, line search, trust-region methods.
+
+## Interpolation and Approximation
+- Mathematical background: existence and uniqueness of interpolant.
+- Polynomial interpolation: Vandermonde matrix, Lagrange and Newton forms, divided differences, Hermite interpolation, convergence and error bound for polynomial interpolation of a continuous function, Runge phenomenon, Chebyshev points, Taylor polynomial.
+- Piecewise polynomial interpolation: Hermite cubic interpolation, splines, cubic spline interpolation, natural cubic spline.
+- Trigonometric interpolation: discrete Fourier transform, FFT algorithm
+- Orthogonal polynomials: function spaces, inner products, orthogonality, Gram-Schmidt orthogonalization, three-term recurrence, Legendre polynomials, Chebyshev polynomials.
+- Polynomial approximation: Weierstass Approximation Theorem, best uniform approximation, least squares approximation.
+
+## Numerical Integration and Differentiation
+- Mathematical background: Riemann sums, existence of Riemann integral, ill-posedness of differentiation.
+- Numerical quadrature: interpolatory quadrature, method of undetermined coefficients, moment equations, Newton-Cotes quadrature, midpoint rule, trapezoid rule, Simpson's rule, Gaussian quadrature, composite quadrature, adaptive quadrature.
+- Extrapolation methods: Richardson extrapolation, Romberg integration
+- Numerical differentiation: conditioning, interpolation, smoothing, finite difference approximations.
+
+## Initial Value Problems for ODEs
+- Mathematical background: order, reduction to first order, autonomous systems, stability of solutions, linear homogeneous systems with constant coefficients, Jacobian matrix for a nonlinear system.
+- Basic numerical methods: Euler's method, backward Euler method, trapezoid method.
+- Accuracy and stability: truncation error, local error, global error, order of accuracy, stability of numerical method, scalar test problem, convergence, difference equations, root condition, local error estimation, step size control.
+- Multistep methods: explicit and implicit Adams methods, predictor-corrector methods, backward differentiation formulas, solution of implicit equations.
+- Taylor series, Runge-Kutta, and extrapolation methods.
 Boundary Value Problems for ODEs
 Mathematical background: fundamental matrix, Green's function, dichotomy.
 Shooting method
