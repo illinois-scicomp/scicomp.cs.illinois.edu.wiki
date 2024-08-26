@@ -9,7 +9,7 @@ There are numerous facts and techniques that should be known by every PhD gradua
 
 # Advice to the Student
 You should take both CS 450 and CS 555 unless you have already taken equivalent courses elsewhere and done well in them.
-You should obtain several intermediate-level books on numerical analysis and use them to flesh out your knowledge of the topics listed in the syllabus (specific suggestions are given in the accompanying [reading list](#qualifying-exam)). There is often more than one way to express various definitions, theorems, and algorithms, and you should find ways of expressing them that you are comfortable with.
+You should obtain several intermediate-level books on numerical analysis and use them to flesh out your knowledge of the topics listed in the syllabus (specific suggestions are given in the accompanying [reading list](#reading-list)). There is often more than one way to express various definitions, theorems, and algorithms, and you should find ways of expressing them that you are comfortable with.
 You should confer with your faculty advisor, who can give you a realistic assessment of your potential as well as specific advice on exam preparation.
 You should practice as much as possible by answering the sample questions and questions from previous NA Qual exams, and by conducting mock quals with fellow students and/or your advisor. The latter will give you experience answering questions "on your feet" in a setting that approximates that of the actual exam, and will help you become more comfortable with the exam format.
 
