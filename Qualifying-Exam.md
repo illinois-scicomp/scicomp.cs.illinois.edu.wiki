@@ -69,30 +69,35 @@ The student is expected to have a general knowledge of the following topics at a
 - Accuracy and stability: truncation error, local error, global error, order of accuracy, stability of numerical method, scalar test problem, convergence, difference equations, root condition, local error estimation, step size control.
 - Multistep methods: explicit and implicit Adams methods, predictor-corrector methods, backward differentiation formulas, solution of implicit equations.
 - Taylor series, Runge-Kutta, and extrapolation methods.
-Boundary Value Problems for ODEs
-Mathematical background: fundamental matrix, Green's function, dichotomy.
-Shooting method
-Finite difference method
-Collocation method
-Galerkin method
-Numerical Solution of Elliptic PDEs
-Mathematical background: Laplace, Poisson, and Helmholtz equations; essential (Dirichlet) and natural (Neumann) boundary conditions.
-Weighted residual methods: weak form, trial and test functions; Divergence Theorem and integration by parts, Rayleigh-Ritz-Galerkin method, stiffness matrix and load vector.
-Finite element methods: linear and quadratic finite elements, shape functions, basis functions, quadrature, assembly.
-Finite difference methods: five-point stencil, symmetry and positive definiteness, fast direct solvers (e.g., cyclic reduction).
-Numerical Solution of Parabolic PDEs
-Mathematical background: heat equation in one and two space dimensions, boundary conditions, advection-diffusion equation, Burgers' equation, ill-posedness of backward heat equation.
-Numerical methods: theta method, Crank-Nicolson method, method of lines, ADI.
-Accuracy and stability: local and global truncation error, Fourier (von Neumann) stability analysis.
-Linearization of nonlinear discrete equations by Newton's method.
-Numerical Solution of Hyperbolic PDEs
-Mathematical background: classification of first-order systems and second-order single equations, characteristics, domain of dependence.
-Conservation laws: advection equation, wave equation, inviscid Burgers' equation.
-Finite difference methods: consistency, stability, convergence, Lax Equivalence Theorem, Fourier (von Neumann) stability analysis.
-Reading List
+
+## Boundary Value Problems for ODEs
+- Mathematical background: fundamental matrix, Green's function, dichotomy.
+- Shooting method
+- Finite difference method
+- Collocation method
+- Galerkin method
+
+## Numerical Solution of Elliptic PDEs
+- Mathematical background: Laplace, Poisson, and Helmholtz equations; essential (Dirichlet) and natural (Neumann) boundary conditions.
+- Weighted residual methods: weak form, trial and test functions; Divergence Theorem and integration by parts, Rayleigh-Ritz-Galerkin method, stiffness matrix and load vector.
+- Finite element methods: linear and quadratic finite elements, shape functions, basis functions, quadrature, assembly.
+- Finite difference methods: five-point stencil, symmetry and positive definiteness, fast direct solvers (e.g., cyclic reduction).
+
+##  Numerical Solution of Parabolic PDEs
+- Mathematical background: heat equation in one and two space dimensions, boundary conditions, advection-diffusion equation, Burgers' equation, ill-posedness of backward heat equation.
+- Numerical methods: theta method, Crank-Nicolson method, method of lines, ADI.
+- Accuracy and stability: local and global truncation error, Fourier (von Neumann) stability analysis.
+- Linearization of nonlinear discrete equations by Newton's method.
+
+## Numerical Solution of Hyperbolic PDEs
+- Mathematical background: classification of first-order systems and second-order single equations, characteristics, domain of dependence.
+- Conservation laws: advection equation, wave equation, inviscid Burgers' equation.
+- Finite difference methods: consistency, stability, convergence, Lax Equivalence Theorem, Fourier (von Neumann) stability analysis.
+
+# Reading List
 The following reading list contains many books, but you aren't expected to read all of them! Typically, you will need to read only one or two books in any given category. The point of this list is to provide a wide variety of choices so that you can find sources you are comfortable with for learning or reviewing all of the material on the exam syllabus. Some items are highlighted in red because they offer especially concise coverage of requisite topics at about the right level expected for the exam, so these are a good place to start. You may also need to consult other references, however, to flesh out some topics in greater depth or detail, but you should be aware that many of these references go far beyond the minimum you are expected to know for the exam.
 
-General Numerical Analysis (Comprehensive, Intermediate-Level)
+## General Numerical Analysis (Comprehensive, Intermediate-Level)
 A good general numerical analysis text will cover perhaps half to three-quarters of the material you need to know for the exam, so this is the obvious place to begin your reading. The book by Heath is comprehensive, concise, and up to date, and is the textbook used for CS 450, so it is a good candidate to read (or reread) for exam preparation. It contains no formal proofs, however, so you may want additionally to consult one or two of the more mathematical texts listed here.
 
 K. Atkinson, An Introduction to Numerical Analysis, 2nd ed., Wiley, 1989.
@@ -109,13 +114,15 @@ M. Schatzman, Numerical Analysis: A Mathematical Introduction, Oxford, 2002.
 H. R. Schwarz, Numerical Analysis: A Comprehensive Introduction, Wiley, 1989.
 J. Stoer and R. Bulirsch, Introduction to Numerical Analysis, 3rd ed., Springer, 2002.
 E. Suli and D. Mayers, An Introduction to Numerical Analysis, Cambridge, 2003.
-Numerical Computation (Error Analysis, Finite-Precision Arithmetic)
+
+## Numerical Computation (Error Analysis, Finite-Precision Arithmetic)
 These topics are covered adequately in most general texts, including Heath, but the following references provide further details and examples on error analysis and floating-point arithmetic.
 
 D. Goldberg, What every computer scientist should know about floating-point arithmetic, ACM Computing Surveys, 18(1):5-48, 1991.
 N. J. Higham, Accuracy and Stability of Numerical Algorithms, 2nd ed., SIAM, 2002.
 M. L. Overton, Numerical Computing with IEEE Floating Point Arithmetic, SIAM, 2001.
-Numerical Linear Algebra (Linear Systems, Least Squares, Eigenvalues)
+
+## Numerical Linear Algebra (Linear Systems, Least Squares, Eigenvalues)
 There are many good books on this topic, from the relatively concise textbook by Trefethen and Bau to the encyclopedic treatise by Golub and Van Loan. Trefethen and Bau goes very little beyond the coverage in Heath, but offers a distinct perspective that will enrich your knowledge. It would also be a good idea to consult a book specifically on iterative methods for linear systems, several of which are listed here.
 
 Z. Bai, et al., Templates for the Solution of Algebraic Eigenvalue Problems, SIAM, 2000.
@@ -131,7 +138,8 @@ G. W. Stewart, Matrix Algorithms, Vol. I: Basic Decompositions, SIAM, 1998; Vol.
 L. N. Trefethen and D. Bau, Numerical Linear Algebra, SIAM, 1997.
 H. A. van der Vorst, Iterative Krylov Methods for Large Linear Systems, Cambridge, 2003
 D. S. Watkins, Fundamentals of Matrix Computations, 2nd ed., Wiley, 2002
-Nonlinear Equations and Optimization
+
+## Nonlinear Equations and Optimization
 The books by Kelley provide concise coverage, but with greater mathematical detail than most general NA texts, of everything you need to know in this category. The other references listed here are excellent, but contain either greater depth (e.g., Ortega and Rheinboldt) or more topics (e.g., constrained optimization) than required for the exam.
 
 J. E. Dennis and R. B. Schnabel, Numerical Methods for Unconstrained Optimization and Nonlinear Equations, SIAM, 1996 (reprint of 1983 ed.).
@@ -141,7 +149,8 @@ C. T. Kelley, Iterative Methods for Optimization, SIAM, 1999.
 C. T. Kelley, Solving Nonlinear Equations with Newton's Method, SIAM, 2003.
 J. Nocedal and S. J. Wright, Numerical Optimization, Springer, 1999.
 J. M. Ortega and W. C. Rheinboldt, Iterative Solution of Nonlinear Equations in Several Variables, Academic, 1970.
-Interpolation and Approximation
+
+## Interpolation and Approximation
 These topics are adequately covered in many general NA texts, but it may nevertheless be a good idea to gain additional depth and details by consulting a more specialized book, such as Phillips. Note that Heath covers interpolation but not approximation of functions.
 
 P. J. Davis, Interpolation and Approximation, Dover, 1975 (reprint of 1963 ed.).
@@ -149,13 +158,15 @@ C. de Boor, A Practical Guide to Splines, 2nd ed., Springer, 1984.
 W. Gautschi, Orthogonal Polynomials: Computation and Approximation, Oxford, 2004
 G. M. Phillips, Interpolation and Approximation by Polynomials, Springer, 2003.
 T. J. Rivlin, An Introduction to the Approximation of Functions, Dover, 1981 (reprint of 1969 ed.).
-Numerical Integration and Differentiation
+
+## Numerical Integration and Differentiation
 Again, these topics are adequately covered in many general NA texts, but it may nevertheless be a good idea to gain additional depth and details by consulting a more specialized book, though all of the books listed go well beyond the minimum you will need.
 
 P. J. Davis and P. Rabinowitz, Methods of Numerical Integration, 2nd ed., Academic, 1984.
 G. Evans, Practical Numerical Integration, Wiley, 1993.
 A. R. Krommer and C. W. Ueberhuber, Computational Integration, SIAM, 1998.
-Numerical Solution of ODEs
+
+## Numerical Solution of ODEs
 Although this topic is covered adequately for purposes of the exam in many general NA texts, it is probably a good idea to go somewhat beyond that level by reading a more specialized source, such as Ascher and Petzold or Iserles, both of which are reasonably concise (but still go somewhat beyond the minimum you need).
 
 U. M. Ascher and L. R. Petzold, Computer Methods for Ordinary Differential Equations and Differential-Algebraic Equations, SIAM, 1998
@@ -164,7 +175,8 @@ P. Deuflhard and F. Bornemann, Scientific Computing with Ordinary Differential E
 J. R. Dormand, Numerical Methods for Differential Equations, CRC Press, 1996.
 A. Iserles, A First Course in the Numerical Analysis of Differential Equations, Cambridge, 1996.
 L. F. Shampine, Numerical Solution of Ordinary Differential Equations, Chapman & Hall, 1994.
-Numerical Solution of PDEs
+
+## Numerical Solution of PDEs
 This is the topic on the exam syllabus that is by far the least well covered in general NA texts (indeed, some omit it entirely), so you will definitely need to do some additional reading here. Concise, minimally adequate sources are Morton and Mayers for finite difference methods and Johnson for finite element methods, both of which have been used as texts for CS 555. Note that Johnson's book has been superseded by the more recent book by Eriksson et al., but the latter is twice as long. Another attractive alternative is the book by Iserles, which covers both ODEs and PDEs (both finite difference and finite element methods) from a single, coherent perspective, and is relatively concise considering its breadth of coverage.
 
 U. M. Ascher, Numerical Methods for Evolutionary Differential Equations, SIAM, 2008.
@@ -183,27 +195,28 @@ A. Quarteroni and A. Valli, Numerical Approximation of Partial Differential Equa
 J. C. Strikwerda, Finite Difference Schemes and Partial Differential Equations, 2nd ed., SIAM, 2004.
 J. W. Thomas, Numerical Partial Differential Equations, Vol. 1: Finite Difference Methods, Springer, 1995.
 J. W. Thomas, Numerical Partial Differential Equations, Vol. 2: Conservation Laws and Elliptic Equations, Springer, 1999.
-Mathematical Background
+
+## Mathematical Background
 Research in numerical analysis generally relies on a substantial knowledge of mathematics and mathematical techniques. The relevant mathematical background material is typically learned through a combination of courses, books, and experience. Listed here are the major mathematical topics with which you should be reasonably familiar, along with (highly selective) suggested references for learning or reviewing them at an appropriate level for the exam. For convenience, mathematics courses at UIUC that cover each topic are also listed here. This does not mean that you are required to take these courses (or their equivalent elsewhere) or read these specific references in order to pass the exam. However, mathematical questions that are directly relevant to numerical methods (e.g., boundary conditions and well-posedness for PDEs, integration by parts, divergence theorem, etc.) may be asked on the exam, and you should prepare accordingly.
 
-Linear Algebra (Math 415 or 418): vector spaces, linear independence, rank, bases, orthogonality, projectors
+- Linear Algebra (Math 415 or 418): vector spaces, linear independence, rank, bases, orthogonality, projectors
 G. Strang, Introduction to Linear Algebra, 3rd ed., Wellesley-Cambridge Press, 2003.
-Matrix Theory (Math 415 or 418): eigenvalues, multiplicity, Schur form, Jordan form
+- Matrix Theory (Math 415 or 418): eigenvalues, multiplicity, Schur form, Jordan form
 C. D. Meyer, Matrix Analysis and Applied Linear Algebra, SIAM, 2000.
 R. A. Horn and C. R. Johnson, Matrix Analysis, Cambridge, 1985.
-Vector Analysis (Math 481): gradient, divergence, curl, divergence theorem
+- Vector Analysis (Math 481): gradient, divergence, curl, divergence theorem
 P. C. Matthews, Vector Calculus, Springer, 1998.
-Ordinary Differential Equations (Math 441 or 550): IVPs, BVPs, existence, uniqueness, stability
+- Ordinary Differential Equations (Math 441 or 550): IVPs, BVPs, existence, uniqueness, stability
 R. M. M. Mattheij and J. Molenaar, Ordinary Differential Equations in Theory and Practice, SIAM, 2002 (reprint of 1996 ed.).
-Partial Differential Equations (Math 442 or 553): classification, initial/boundary conditions, characteristics
+- Partial Differential Equations (Math 442 or 553): classification, initial/boundary conditions, characteristics
 W. A. Strauss, Partial Differential Equations, An Introduction, Wiley, 1992.
 A. Tveito and R. Winther, Introduction to Partial Differential Equations: A Computational Approach, Springer, 1998.
-Real Analysis (Math 444, 447, or 540/541): limits, continuity, differentiability, integrability
+- Real Analysis (Math 444, 447, or 540/541): limits, continuity, differentiability, integrability
 S. Abbott, Understanding Analysis, Springer, 2001.
 D. Estep, Practical Analysis in One Variable, 2002.
-Functional Analysis (Math 546): Banach spaces, Hilbert spaces, Sobolev spaces, linear operators, linear functionals
+- Functional Analysis (Math 546): Banach spaces, Hilbert spaces, Sobolev spaces, linear operators, linear functionals
 K. Atkinson and W. Han, Theoretical Numerical Analysis: A Functional Analysis Framework, Springer, 2001.
 K. Saxe, Beginning Functional Analysis, Springer, 2002.
-Applied Mathematics (Math 498, 556/557 or TAM 541/542):
+- Applied Mathematics (Math 498, 556/557 or TAM 541/542):
 G. Strang, Introduction to Applied Mathematics, Wellesley-Cambridge Press, 1986.
 G. Strang, Computational Science and Engineering, Wellesley-Cambridge Press, 2007.
