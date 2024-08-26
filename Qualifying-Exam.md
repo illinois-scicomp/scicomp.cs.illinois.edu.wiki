@@ -1,3 +1,5 @@
+# Scientific Computing ‐‐ Numerical Analysis PhD Qualifying Exam
+
 # General Description
 The Numerical Analysis PhD Qualifying Examination (NA Qual) is intended to determine whether a student is qualified to begin research toward a PhD dissertation in the general area of numerical analysis. The NA Qual also enforces a breadth requirement in numerical analysis. The format is a 90-minute oral examination in which a committee of three faculty members asks the student questions on any topic listed in the [examination syllabus](#examination-syllabus). The student is expected to be able to supply any requested details, such as proofs and derivations, on the whiteboard without consulting any notes or references.
 
