@@ -100,20 +100,20 @@ The following reading list contains many books, but you aren't expected to read 
 ## General Numerical Analysis (Comprehensive, Intermediate-Level)
 A good general numerical analysis text will cover perhaps half to three-quarters of the material you need to know for the exam, so this is the obvious place to begin your reading. The book by Heath is comprehensive, concise, and up to date, and is the textbook used for CS 450, so it is a good candidate to read (or reread) for exam preparation. It contains no formal proofs, however, so you may want additionally to consult one or two of the more mathematical texts listed here.
 
-K. Atkinson, *An Introduction to Numerical Analysis*, 2nd ed., Wiley, 1989.
-G. Dahlquist and A. Bjorck, *Numerical Methods in Scientific Computing*, SIAM, 2008.
-P. Deuflhard and A. Hohmann, *Numerical Analysis in Modern Scientific Computing*, 2nd ed., Springer, 2003.
-W. Gautschi, *Numerical Analysis: An Introduction*, Birkhauser, 1997.
-M. T. Heath, *Scientific Computing: An Introductory Survey*, 2nd ed., McGraw-Hill, 2002.
-E. Isaacson and H. B. Keller, *Analysis of Numerical Methods*, Dover, 1994 (reprint of 1966 ed.).
-D. Kincaid and W. Cheney, *Numerical Analysis: Mathematics of Scientific Computing*, 3rd ed., Brooks/Cole, 2002.
-R. Kress, *Numerical Analysis*, Springer, 1998.
-J. M. Ortega, *Numerical Analysis: A Second Course*, SIAM, 1990 (reprint of 1972 ed.).
-A. Quarteroni, R. Sacco, and F. Saleri, *Numerical Mathematics*, Springer, 2000.
-M. Schatzman, *Numerical Analysis: A Mathematical Introduction*, Oxford, 2002.
-H. R. Schwarz, *Numerical Analysis: A Comprehensive Introduction*, Wiley, 1989.
-J. Stoer and R. Bulirsch, *Introduction to Numerical Analysis*, 3rd ed., Springer, 2002.
-E. Suli and D. Mayers, *An Introduction to Numerical Analysis*, Cambridge, 2003.
+- K. Atkinson, *An Introduction to Numerical Analysis*, 2nd ed., Wiley, 1989.
+- G. Dahlquist and A. Bjorck, *Numerical Methods in Scientific Computing*, SIAM, 2008.
+- P. Deuflhard and A. Hohmann, *Numerical Analysis in Modern Scientific Computing*, 2nd ed., Springer, 2003.
+- W. Gautschi, *Numerical Analysis: An Introduction*, Birkhauser, 1997.
+- M. T. Heath, *Scientific Computing: An Introductory Survey*, 2nd ed., McGraw-Hill, 2002.
+- E. Isaacson and H. B. Keller, *Analysis of Numerical Methods*, Dover, 1994 (reprint of 1966 ed.).
+- D. Kincaid and W. Cheney, *Numerical Analysis: Mathematics of Scientific Computing*, 3rd ed., Brooks/Cole, 2002.
+- R. Kress, *Numerical Analysis*, Springer, 1998.
+- J. M. Ortega, *Numerical Analysis: A Second Course*, SIAM, 1990 (reprint of 1972 ed.).
+- A. Quarteroni, R. Sacco, and F. Saleri, *Numerical Mathematics*, Springer, 2000.
+- M. Schatzman, *Numerical Analysis: A Mathematical Introduction*, Oxford, 2002.
+- H. R. Schwarz, *Numerical Analysis: A Comprehensive Introduction*, Wiley, 1989.
+- J. Stoer and R. Bulirsch, *Introduction to Numerical Analysis*, 3rd ed., Springer, 2002.
+- E. Suli and D. Mayers, *An Introduction to Numerical Analysis*, Cambridge, 2003.
 
 ## Numerical Computation (Error Analysis, Finite-Precision Arithmetic)
 These topics are covered adequately in most general texts, including Heath, but the following references provide further details and examples on error analysis and floating-point arithmetic.
