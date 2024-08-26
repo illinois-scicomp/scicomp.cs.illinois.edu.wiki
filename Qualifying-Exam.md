@@ -200,23 +200,23 @@ This is the topic on the exam syllabus that is by far the least well covered in 
 Research in numerical analysis generally relies on a substantial knowledge of mathematics and mathematical techniques. The relevant mathematical background material is typically learned through a combination of courses, books, and experience. Listed here are the major mathematical topics with which you should be reasonably familiar, along with (highly selective) suggested references for learning or reviewing them at an appropriate level for the exam. For convenience, mathematics courses at UIUC that cover each topic are also listed here. This does not mean that you are required to take these courses (or their equivalent elsewhere) or read these specific references in order to pass the exam. However, mathematical questions that are directly relevant to numerical methods (e.g., boundary conditions and well-posedness for PDEs, integration by parts, divergence theorem, etc.) may be asked on the exam, and you should prepare accordingly.
 
 - Linear Algebra (Math 415 or 418): vector spaces, linear independence, rank, bases, orthogonality, projectors
-G. Strang, Introduction to Linear Algebra, 3rd ed., Wellesley-Cambridge Press, 2003.
+    * G. Strang, *Introduction to Linear Algebra*, 3rd ed., Wellesley-Cambridge Press, 2003.
 - Matrix Theory (Math 415 or 418): eigenvalues, multiplicity, Schur form, Jordan form
-C. D. Meyer, Matrix Analysis and Applied Linear Algebra, SIAM, 2000.
-R. A. Horn and C. R. Johnson, Matrix Analysis, Cambridge, 1985.
+    * C. D. Meyer, *Matrix Analysis and Applied Linear Algebra*, SIAM, 2000.
+    * R. A. Horn and C. R. Johnson, *Matrix Analysis*, Cambridge, 1985.
 - Vector Analysis (Math 481): gradient, divergence, curl, divergence theorem
-P. C. Matthews, Vector Calculus, Springer, 1998.
+    * P. C. Matthews, *Vector Calculus*, Springer, 1998.
 - Ordinary Differential Equations (Math 441 or 550): IVPs, BVPs, existence, uniqueness, stability
-R. M. M. Mattheij and J. Molenaar, Ordinary Differential Equations in Theory and Practice, SIAM, 2002 (reprint of 1996 ed.).
+    * R. M. M. Mattheij and J. Molenaar, *Ordinary Differential Equations in Theory and Practice*, SIAM, 2002 (reprint of 1996 ed.).
 - Partial Differential Equations (Math 442 or 553): classification, initial/boundary conditions, characteristics
-W. A. Strauss, Partial Differential Equations, An Introduction, Wiley, 1992.
-A. Tveito and R. Winther, Introduction to Partial Differential Equations: A Computational Approach, Springer, 1998.
+    * W. A. Strauss, *Partial Differential Equations*, An Introduction, Wiley, 1992.
+    * A. Tveito and R. Winther, *Introduction to Partial Differential Equations: A Computational Approach*, Springer, 1998.
 - Real Analysis (Math 444, 447, or 540/541): limits, continuity, differentiability, integrability
-S. Abbott, Understanding Analysis, Springer, 2001.
-D. Estep, Practical Analysis in One Variable, 2002.
+    * S. Abbott, *Understanding Analysis*, Springer, 2001.
+    * D. Estep, *Practical Analysis in One Variable*, 2002.
 - Functional Analysis (Math 546): Banach spaces, Hilbert spaces, Sobolev spaces, linear operators, linear functionals
-K. Atkinson and W. Han, Theoretical Numerical Analysis: A Functional Analysis Framework, Springer, 2001.
-K. Saxe, Beginning Functional Analysis, Springer, 2002.
+    * K. Atkinson and W. Han, *Theoretical Numerical Analysis: A Functional Analysis Framework*, Springer, 2001.
+    * K. Saxe, *Beginning Functional Analysis*, Springer, 2002.
 - Applied Mathematics (Math 498, 556/557 or TAM 541/542):
-G. Strang, Introduction to Applied Mathematics, Wellesley-Cambridge Press, 1986.
-G. Strang, Computational Science and Engineering, Wellesley-Cambridge Press, 2007.
+    * G. Strang, *Introduction to Applied Mathematics*, Wellesley-Cambridge Press, 1986.
+    * G. Strang, *Computational Science and Engineering*, Wellesley-Cambridge Press, 2007.
