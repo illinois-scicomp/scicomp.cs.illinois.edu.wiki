@@ -1,3 +1,9 @@
+# This page has move to https://siebelschool.illinois.edu/academics/graduate/phd-program/qualifying-exam/sci-comp
+
+
+***
+
+
 # Scientific Computing ‐‐ Numerical Analysis PhD Qualifying Exam
 
 # General Description
